@@ -4,7 +4,7 @@ Looking at this page should only be necessary if you are actively looking at or 
 
 ## Config
 
-Similarly to the geospatial Minesweeper game, this project takes a JS config object with a very similar API surface. It looks like this:
+Similarly to my Minesweeper game, this project extracts and interprets geospatial data from a GeoTIFF file and takes a JS config object that is very similar to the `minesweeperOptions` object used in [`eodash`](https://github.com/eurodatacube/eodash):
 
 ```
 {
