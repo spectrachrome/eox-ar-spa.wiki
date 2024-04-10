@@ -14,17 +14,19 @@ Similarly to the geospatial Minesweeper game, this project takes a JS config obj
 }
 ```
 
-## `bbox`
+## Parameters
+
+### `bbox`
 The area on the globe where bars will render.
 
-## `url`
+### `url`
 Where to load the GeoTIFF data from.
 
-## `projection`
+### `projection`
 The map projection of the GeoTIFF input.
 
-## `width`
+### `width`
 How many 3D bars to place horizontally across the width of the GeoTIFF bounding box.
 
-## `height`
+### `height`
 How many 3D bars to place vertically across the height of the GeoTIFF bounding box.
