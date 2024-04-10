@@ -4,7 +4,7 @@ Looking at this page should only be necessary if you are actively looking at or 
 
 ## Config
 
-Just like my Minesweeper game, this project extracts, interprets and renders geospatial data from a GeoTIFF file and takes a JS config object that is very similar to the `minesweeperOptions` object used in [`eodash`](https://github.com/eurodatacube/eodash):
+Just like my Minesweeper game, this project extracts, interprets and renders geospatial data from a GeoTIFF file. The configuration object of the AR demonstrator is very similar to the `minesweeperOptions` object used in [`eodash`](https://github.com/eurodatacube/eodash):
 
 ```
 {
