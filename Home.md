@@ -1,3 +1,5 @@
+<img width="700" alt="Screenshot 2024-04-09 at 14 26 36" src="https://github.com/spectrachrome/eox-ar-spa/assets/94269527/2746331d-1c45-45b4-8ad3-8623e7af9513">
+
 Hi there! 👋
 
 This is the official wiki of the `eox-ar` project.
