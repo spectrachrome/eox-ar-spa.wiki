@@ -2,6 +2,8 @@ Welcome to the eox-ar-spa wiki!
 
 Looking at this page should only be necessary if you are actively looking at or working on the source code of the AR demonstrator. Otherwise, just open the deployed page on a device with a camera, allow the usage of the camera and point your device camera at the Hiro marker found in the README of this project.
 
+## Config
+
 Similarly to the geospatial Minesweeper game, this project takes a JS config object with a very similar API surface. It looks like this:
 
 ```
