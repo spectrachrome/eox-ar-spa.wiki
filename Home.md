@@ -1,1 +1,30 @@
 Welcome to the eox-ar-spa wiki!
+
+Similarly to the geospatial Minesweeper game, this project takes a JS config object with a very similar API surface. It looks like this:
+
+```
+{
+  geotiff: {
+      bbox: [-1.406250, 40.647304, 22.236328, 54.007769], // Europe
+      url: 'https://eox-ideas.s3.eu-central-1.amazonaws.com/GHS_POP_E2020_GLOBE_R2023A_4326_3ss_V1_0_4326_COG_cutout.tif',
+      projection: 'EPSG:4326',
+      width: 20,
+      height: 10,
+  },
+}
+```
+
+## `bbox`
+The area on the globe where bars will render.
+
+## `url`
+Where to load the GeoTIFF data from.
+
+## `projection`
+The map projection of the GeoTIFF input.
+
+## `width`
+How many 3D bars to place horizontally across the width of the GeoTIFF bounding box.
+
+## `height`
+How many 3D bars to place vertically across the height of the GeoTIFF bounding box.
