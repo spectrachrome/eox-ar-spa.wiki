@@ -1,6 +1,10 @@
-Welcome to the eox-ar-spa wiki!
+Hi there! 👋
 
-Looking at this page should only be necessary if you are actively looking at or working on the source code of the AR demonstrator. Otherwise, just open the deployed page on a device with a camera, allow the usage of the camera and point your device camera at the Hiro marker found in the README of this project.
+This is the official wiki of the `eox-ar` project.
+
+Looking at this page should only be necessary if you are actively working on the source code of the AR demonstrator. Otherwise, just open the deployed page on a device with a camera, allow the usage of the camera and point your device camera at the Hiro marker found in the README of this project.
+
+Using custom markers (for example with ESA logo) is still a work-in-progress as I did not manage to get the framework to recognize my EOX marker made with the [AR.js Marker Training](https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html).
 
 ## Config
 
